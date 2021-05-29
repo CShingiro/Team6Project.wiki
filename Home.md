@@ -1,4 +1,6 @@
-# Welcome to the Team6Project wiki!
+# Welcome to the Team6Project wiki.
+
+Group members are encouraged to add and delete items and descriptions as they develop.
 
 * So far, we have a space explorer adventure that begins when the player lands their asteroid-damaged ship on a desolate planet.
 
