@@ -14,4 +14,4 @@ Group members are encouraged to add and delete items and descriptions as they de
 
 * The alien becomes more hostile and brings more challenges to be met through a space-invaders style arcade game. They need to dodge asteroids and blast robot drones, for example. If the player makes it far enough, they can confront the alien and find a way to defeat it. During this section, players can accumulate points.
 
-* A successful player gets to have their name, which they entered earlier, to the list of high scores.
+* A successful player gets to have their name, which they entered earlier, added to the list of high scores. This opens the possibility or creating a simple database for storing this. 
