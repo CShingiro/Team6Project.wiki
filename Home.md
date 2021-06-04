@@ -1,4 +1,4 @@
-# Welcome to the Team6Project wiki.
+# Adventure in Galaxy 6 Game Notes and Structure
 
 Group members are encouraged to add and delete items and descriptions as they develop. So far:
 
