@@ -3,8 +3,11 @@
 The objective is to create a captivating and fun interactive website that entertains with an educational element. We’ll have multiple sections with a story-based flow that naturally guides the user through the quiz-style content and rewards them with more fun at the end. The result will be a website we can present to the members of our class and make part of a portfolio.
 
 Each person is allocated a role overseeing elements of the project but we all contribute to all areas. We have chosen to have no specific team leader, favouring votes on major decisions.
+
 Eric and Navtej: Code writing and debugging
+
 Christian: audio, visual design, graphics
+
 Christopher: Story, meeting logs, and documentation of both product and project
 
 **Major Phases:**
