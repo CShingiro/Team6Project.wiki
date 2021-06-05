@@ -7,4 +7,4 @@
 # June 4th, 2021
 * We discussed during class our plan and began to assign new roles to the group members. We made note of all deadlines and gave a structure to  the project. We updated the wiki to now include the plan and all relevant due dates.
 # June 5th, 2021
-* We were ahead of schedule, so the group members present, Christopher, Eric, and Christian decided to brainstorm on key ideas of the interactive features of the site. A general consensus was reached on a black background with white text and fade-in features of the storyboard in between the active games. As a side note, a preliminary design of the alien was introduced by Christian.
+* We were ahead of schedule, so the group members present, Christopher, Eric, and Christian decided to brainstorm on key ideas of the interactive features of the site. A general consensus was reached by all members present on a black background with white text and fade-in features of the storyboard in between the active games. As a side note, a preliminary design of the alien was introduced by Christian.Eric requested a copy of the gantt file for his records.
