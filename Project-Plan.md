@@ -44,13 +44,13 @@ Presentation August 14 - 20
 * Close the project and reflect on its reception
 
 Specific Deadlines:
-June 11 deadline to have basic page requirements and consult the client on our idea.
-June 18 deadline for finalizing the page, javascript and stylesheet requirements with final consultation from customer
-June 25 will be the start of wireframe design
-July 2 will be deadline to complete wireframe design
-July 9 consultation with customer on design and implementing any necessary changes. Will finish draft on the same day.
-July 16 implementing primary stages by developing basic structure of the web site
-July 30 basic layout completed
-August 6 Media assets and designs
-August 13 testing
-August 20 presentation and completion
+* June 11 deadline to have basic page requirements and consult the client on our idea.
+* June 18 deadline for finalizing the page, javascript and stylesheet requirements with final consultation from customer
+* June 25 will be the start of wireframe design
+* July 2 will be deadline to complete wireframe design
+* July 9 consultation with customer on design and implementing any necessary changes. Will finish draft on the same day.
+* July 16 implementing primary stages by developing basic structure of the web site
+* July 30 basic layout completed
+* August 6 Media assets and designs
+* August 13 testing
+* August 20 presentation and completion
