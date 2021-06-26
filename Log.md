@@ -15,6 +15,7 @@
 # June 19th, 2021
 * In the regularly scheduled team meetings, Christopher and Christian outlined what was necessary to complete the requirements analysis. The final copy of the requirements analysis report was completed by Christopher and Christian was a co-author for the User Design Analysis. Christopher, Christian, and Eric were present for the meeting. Navtej was absent. We met from 9am-10:30am.
 # June 25th, 2021
-* In class, we completed the wire-frames and outlined our plan to complete the trial home page and trial logo. Christopher presented his version of the logo earlier in the week. 
+* In class, we completed a rough version of the wire-frames and outlined our plan to complete the trial home page and trial logo. Christopher presented his version of the logo earlier in the week, on Wednesday. 
 # June 26th, 2021
-* Navtej and Christian presented their respective trial logos. 
+* Meeting started at 8:00am
+Navtej and Christian presented their respective trial logos at the start of the meeting. Eric and Christopher arrived later to the meeting, at 8:45am. Christopher had presented a trial logo on Wednesday, and Eric completed and presented a trial version of the logo later on in the meeting, at 9:15am. A new sample wireframe was completed by Navtej. Mutual agreement was reached on an emergency meeting brought forward by Navtej to ensure that the design was completed at the end of the weekend. Emergency meeting will be held on Sunday, June 27th, at 8:00am.
