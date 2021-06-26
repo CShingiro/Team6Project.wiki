@@ -14,3 +14,7 @@
 * In class, we asked the client important questions about what was expected for the website. After Christopher and Christian documented questions and answers from all six groups, we then had the necessary notes to complete our requirements analysis.
 # June 19th, 2021
 * In the regularly scheduled team meetings, Christopher and Christian outlined what was necessary to complete the requirements analysis. The final copy of the requirements analysis report was completed by Christopher and Christian was a co-author for the User Design Analysis. Christopher, Christian, and Eric were present for the meeting. Navtej was absent. We met from 9am-10:30am.
+# June 25th, 2021
+* In class, we completed the wire-frames and outlined our plan to complete the trial home page and trial logo. Christopher presented his version of the logo earlier in the week. 
+# June 26th, 2021
+* Navtej and Christian presented their respective trial logos. 
