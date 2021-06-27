@@ -4,11 +4,13 @@ The objective is to create a captivating and fun interactive website that entert
 
 Each person is allocated a role overseeing elements of the project but we all contribute to all areas. We have chosen to have no specific team leader, favouring votes on major decisions.
 
-Eric and Navtej: Code writing and debugging
+Eric: Code writing and debugging
 
-Christian: audio, visual design, graphics
+Navtej: Design, code writing and debugging
 
-Christopher: Story, meeting logs, and documentation of both product and project
+Christian: photos, graphics
+
+Christopher: visual bible, meeting logs, and documentation of both product and project
 
 **Major Phases:**
 
