@@ -20,7 +20,7 @@
 * Meeting started at 8:00am
 Navtej and Christian presented their respective trial logos at the start of the meeting. Eric and Christopher arrived later to the meeting, at 8:45am. Christopher had presented a trial logo on Wednesday, and Eric completed and presented a trial version of the logo later on in the meeting, at 9:15am. A new sample wireframe was completed by Navtej. Mutual agreement was reached on an emergency meeting brought forward by Navtej to ensure that the design was completed at the end of the weekend. Emergency meeting will be held on Sunday, June 27th, at 8:00am.
 # June 27th, 2021
-*Everyone showed up at 8 am to discuss the existing web designs, which were now half complete. Talked about menu and the interface, and agreed on Navtej’s plan of having buttons reveal each menu section. Navtej and Christopher stayed a few hours to finish the desktop and mobile versions. 
+* Everyone showed up at 8 am to discuss the existing web designs, which were now half complete. Talked about menu and the interface, and agreed on Navtej’s plan of having buttons reveal each menu section. Navtej and Christopher stayed a few hours to finish the desktop and mobile versions. 
 # July 8th, 2021
-*Emergency Meeting called by Navtej at 12:30pm
+* Emergency Meeting called by Navtej at 12:30pm
 We needed to complete the final touches on the mobile prototype and the Web prototype. That was done by Navtej and Christopher. A brief description of each deliverable was completed by Christian. Meeting was brief: 30 minutes. Navtej, Christopher and Christian was present. Eric St. Louis was absent due to an exam.
