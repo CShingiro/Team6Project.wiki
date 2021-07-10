@@ -24,3 +24,5 @@ Navtej and Christian presented their respective trial logos at the start of the 
 # July 8th, 2021
 * Emergency Meeting called by Navtej at 12:30pm
 We needed to complete the final touches on the mobile prototype and the Web prototype. That was done by Navtej and Christopher. A brief description of each deliverable was completed by Christian. Meeting was brief: 30 minutes. Navtej, Christopher and Christian was present. Eric St. Louis was absent due to an exam.
+# July 10th, 2021
+* Everyone was here at 8:00am. We debriefed our reactions from the client consultation, and made minor changes to the nav bar layout. We made a significant change to the main page, putting in a larger more friendly image and some scroll effects. Eric suggested and provided the image. Navtej shared his screen as we discussed and agreed on the changes. Our next steps are: Have the group portraits ready for next week, have the mobile site ready for 23 July (Christopher), have the desktop version ready for Aug 6. Navtej will do the home page and Christian is doing the Map page.
