@@ -37,3 +37,5 @@ We needed to complete the final touches on the mobile prototype and the Web prot
 * Christopher, Eric, and Christian were present. Navtej was unable to attend due to travel inconveniences. We worked on editing the pages to include the fonts. We also worked on troubleshooting the issues involved with the fonts established previously.
 # July 24th, 2021
 * Meeting started at noon, Navtej was unable to attend. We worked on getting the Map page to have the proper button layout with Eric suggesting most of the changes and Christian making the updates. Christopher worked on the About Us page and created a new graphic. Next steps were not discussed, but assumed to be continued work on the same elements until next week.
+# July 30th, 2021
+* Christian, Christopher and Eric met from 8 - 9:45. We committed changes on the About page to our main code branch.
