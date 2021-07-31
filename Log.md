@@ -38,4 +38,6 @@ We needed to complete the final touches on the mobile prototype and the Web prot
 # July 24th, 2021
 * Meeting started at noon, Navtej was unable to attend. We worked on getting the Map page to have the proper button layout with Eric suggesting most of the changes and Christian making the updates. Christopher worked on the About Us page and created a new graphic. Next steps were not discussed, but assumed to be continued work on the same elements until next week.
 # July 30th, 2021
-* Christian, Christopher and Eric met from 8 - 9:45. We committed changes on the About page to our main code branch.
+* Christian, Christopher and Eric met from 8 - 9:45. We committed changes on the About page to our main code branch. Christian wanted to work on the Map page and Christopher wanted to work on the About page.
+# July 31st, 2021
+* Christian, Christopher and Eric met from 8:30 - 10:30. We decided we'd wait until Navtej returned to combine all CSS into one file near the end of the project. Christian's progress on the Map page were more productive than Christopher's additions to the About page so we resolved to adapt the Map page's styling to the About page when finished. Christopher decided to keep working on the mobile version of the map page, and Eric worked on getting the home page desktop version to be correct.
