@@ -45,5 +45,5 @@ We needed to complete the final touches on the mobile prototype and the Web prot
 * Christian, Eric and Christopher met in class to discuss progress. Eric had worked on the Home page and committed his changes. We needed to revert some changes from the GitHub history to revert some progress he had missed and overwrote. We continue to work on the Home page getting a final desktop version and getting the map page finished before moving those changes to the About Us page. Christopher will continue working on a write-up for the About Us section. Next meeting should be Saturday morning.
 # August 12, 2021
 * Navtej, Christopher, Eric and Christian met at 4:00 pm to discuss the state of the site and determine the direction of current efforts. We discussed and decided we should merge the CSS files for consistency. Navtej is working on the home page and getting it to layout better especially on mobile, Christian is work more on the Map page and Christopher is getting the About Us page more content as well as hunting down images. We stayed in the meeting until 5:00 pm.
-#August 13th, 2021
+# August 13th, 2021
 * In class
