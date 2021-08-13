@@ -46,4 +46,4 @@ We needed to complete the final touches on the mobile prototype and the Web prot
 # August 12, 2021
 * Navtej, Christopher, Eric and Christian met at 4:00 pm to discuss the state of the site and determine the direction of current efforts. We discussed and decided we should merge the CSS files for consistency. Navtej is working on the home page and getting it to layout better especially on mobile, Christian is work more on the Map page and Christopher is getting the About Us page more content as well as hunting down images. We stayed in the meeting until 5:00 pm.
 # August 13th, 2021
-* In class
+* In class, we all together determined the newest priorites. Christopher uploaded new images for lunch food items and put a first About Us statement. Christian suggested a new layout for the About page. Eric is re-factoring the CSS but waiting until Navtej and Christian are finished making their changes.
