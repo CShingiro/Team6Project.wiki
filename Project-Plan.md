@@ -1,8 +1,12 @@
 **Team 6 term project - Adventure in Galaxy 6**
 
-The objective is to create a captivating and fun interactive website that entertains with an educational element. We’ll have multiple sections with a story-based flow that naturally guides the user through the quiz-style content and rewards them with more fun at the end. The result will be a website we can present to the members of our class and make part of a portfolio.
+The objective was to create a captivating and fun interactive website that entertains with an educational element. We'd have multiple sections with a story-based flow that naturally guides the user through the quiz-style content and rewards them with more fun at the end. The result would be a website we can present to the members of our class and make part of a portfolio.
 
-Each person is allocated a role overseeing elements of the project but we all contribute to all areas. We have chosen to have no specific team leader, favouring votes on major decisions.
+Each person was allocated a role overseeing elements of the project but we all contribute to all areas. We chose to have no specific team leader, favouring votes on major decisions.
+
+**Amended Team 6 term project - Planet 6 Café**
+
+After the first consultation with the client, plans were scrapped for the interactive game and was changed into the Planet 6 café. After the second consultation, our initial prototype was also adjusted to make the site have a more warm and welcoming theme. Plan deadlines remained the same.
 
 Eric: Code writing and debugging
 
